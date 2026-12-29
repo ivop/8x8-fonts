@@ -12,3 +12,8 @@
 * zx - ZX Spectrum ROM fonts, and other fonts. 64 or 96 characters.
 
 The [ttf](ttf) subdirectory contains a Makefile to batch-convert most of these fonts to TrueType with the help of [retrofont](https://github.com/jfjlaros/retrofont) by Jeroen F.J. Laros.
+
+#### Links
+
+* [Old School PC Fonts](https://int10h.org/oldschool-pc-fonts/) including larger BIOS fonts
+* [ZX Origins](https://damieng.com/typography/zx-origins/)
